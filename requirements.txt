@@ -1,4 +1,4 @@
-pypdf>=6.19,<7          # PDF text for the Python inbox pipeline (data/doc_text.py); without it PDFs go to the review queue
+pypdf>=6.19,<8          # PDF text for the Python inbox pipeline (data/doc_text.py); without it PDFs go to the review queue
 markdown>=3.11,<4       # briefings in the app and phone-sized PDF briefs for Google Drive (data/sync_drive.py)
 cryptography>=46,<51    # encrypted backups, release signatures, the phones' HTTPS certificate
 fastapi>=0.143,<0.163   # the app (data/web_app.py); minor releases change behaviour, so one at a time
